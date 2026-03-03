@@ -15,8 +15,8 @@ A simple ERC-20 token built with Solidity and Foundry.
 
 ## Deployed Contract
 - Network: Sepolia Testnet
-- Address: `0xYOUR_CONTRACT_ADDRESS`
-- Etherscan: [View Contract](https://sepolia.etherscan.io/address/0xYOUR_CONTRACT_ADDRESS)
+- Address: `0xD6260eaB9B92987dC31fA3D50046F7E7C7Bc5844`
+- Etherscan: [View Contract](https://sepolia.etherscan.io/address/0xD6260eaB9B92987dC31fA3D50046F7E7C7Bc5844)
 
 ## Run Tests
 forge test -v

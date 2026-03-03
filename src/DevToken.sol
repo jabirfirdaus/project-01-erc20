@@ -6,7 +6,7 @@ import "@openzeppelin/contracts/access/Ownable.sol";
 
 /**
  * @title DevToken
- * @author [Nama kamu]
+ * @author jabirfirdaus
  * @notice Token ERC-20 sederhana dengan fitur mint dan burn
  */
 contract DevToken is ERC20, Ownable {
